@@ -1,0 +1,86 @@
+# === Dépendances ===
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# === Build & caches ===
+.next/
+out/
+build/
+dist/
+.cache/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# === Variables d'environnement (ne jamais committer) ===
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+!.env.example
+
+# === Logs ===
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+
+# === Secrets & tokens (CRITIQUE) ===
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials.json
+service-account.json
+token*.txt
+gh-token*.txt
+**/github-token*
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# === Prisma ===
+prisma/migrations/dev.db*
+prisma/*.db
+prisma/*.db-journal
+
+# === Tests & couverture ===
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# === Uploads & fichiers utilisateurs ===
+uploads/
+public/uploads/
+tmp/
+temp/
+
+# === ARTIFACTS LOCAUX (ne pas pousser) ===
+scripts/v2_body.pdf
+scripts/audit_body.pdf
+scripts/v2_cover.pdf
+scripts/audit_cover.pdf
+worklog.md
+agent-ctx/
